@@ -1,1 +1,34 @@
-{}
+# Variables
+database-server: localhost
+database-port: 1433
+database-name: restaurant
+database-username: developer
+database-password: 'D3v#123457'
+
+
+# Application configuration
+quarkus:
+  http:
+    root-path: /api/v1
+    port: 8089
+
+  datasource:
+    devservices:
+      enabled: false
+    db-kind: mssql
+    username: ${database-username}
+    password: ${database-password}
+    jdbc:
+      url: jdbc:sqlserver://${database-server}:${database-port};databaseName=${database-name};encrypt=true;trustServerCertificate=true
+
+  hibernate-orm:
+    jdbc:
+      timezone: 'America/Lima'
+    schema-management:
+      strategy: none
+    log:
+      sql: true
+      format-sql: true
+
+  smallrye-openapi:
+    servers: /

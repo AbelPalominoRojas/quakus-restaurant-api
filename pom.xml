@@ -72,6 +72,22 @@
             <version>${org.mapstruct.version}</version>
         </dependency>
 
+        <!-- JPA and SQL Server Dependencies -->
+        <dependency>
+            <groupId>io.quarkus</groupId>
+            <artifactId>quarkus-hibernate-orm-panache</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>io.quarkus</groupId>
+            <artifactId>quarkus-jdbc-mssql</artifactId>
+        </dependency>
+
+        <!-- SmallRye OpenAPI documentation -->
+        <dependency>
+            <groupId>io.quarkus</groupId>
+            <artifactId>quarkus-smallrye-openapi</artifactId>
+        </dependency>
+
         <!-- JUnit testing -->
         <dependency>
             <groupId>io.quarkus</groupId>
