@@ -12,4 +12,8 @@ You can run your application in dev mode that enables live coding using:
 mvn quarkus:dev
 ```
 
-> **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
+## Code formatting
+
+```shell script
+mvn spotless::apply
+```
